@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/1 - APPLICATION/">
+    <Project Path="FinancasApp.API/FinancasApp.API.csproj" />
+  </Folder>
+  <Folder Name="/2 -  DOMAIN/">
+    <Project Path="FinancasApp.Domain/FinancasApp.Domain.csproj" />
+  </Folder>
+  <Folder Name="/3 - INFRASCTUCTURE/">
+    <Project Path="FinancasApp.Infra.Data/FinancasApp.Infra.Data.csproj" />
+  </Folder>
+  <Folder Name="/4 - TESTS/" />
+  <Folder Name="/Itens de Solução/">
+    <File Path="docker-compose.yml" />
+  </Folder>
+</Solution>

@@ -1,0 +1,17 @@
+
+services:
+  postgres:
+    image: postgres:latest
+    container_name: postgres-financas
+    environment:
+      POSTGRES_DB: BDFinancas
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: Admin@123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_financas_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_financas_data:
